@@ -2,7 +2,7 @@ export const Friends: Friend[] = [
   {
     title: '楓璃夢',
     description: '時間真的能帶走傷痛嗎',
-    website: 'https://github.com/Harvey2433',
+    website: 'https://blog.maple-bamboo.top:4332/',
     avatar: '/img/friend/FengLiMeng.jpg',
   },
   {
