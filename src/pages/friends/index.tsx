@@ -17,19 +17,7 @@ website: 'https://blog.tendou-aris.com'
 avatar: 'https://blog.tendou-aris.com/img/avatar.png'
 `
 
-function stableFriendOrder(friend: Friend): number {
-  const text = `${friend.title}${friend.website}`
-  let hash = 0
-  for (let i = 0; i < text.length; i++) {
-    hash = (hash * 31 + text.charCodeAt(i)) % 1000000007
-  }
-  return hash
-}
-
-const friends = [...Friends].sort((left, right) => {
-  const order = stableFriendOrder(left) - stableFriendOrder(right)
-  return order || left.title.localeCompare(right.title, 'en-US')
-})
+const friends = Friends
 
 const FriendCard = memo(({ friend }: { friend: Friend }) => (
   <li>
