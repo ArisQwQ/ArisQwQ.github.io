@@ -10,7 +10,7 @@ import styles from './styles.module.css'
 
 const TITLE = translate({ id: 'friends.title', message: '友鏈' })
 const DESCRIPTION = translate({ id: 'friends.description', message: '有很多良友，勝於有很多財富。' })
-const ADD_FRIEND_URL = 'https://github.com/ArisQwQ/blog/edit/main/data/friends.tsx'
+const ADD_FRIEND_URL = 'https://github.com/ArisQwQ/ArisQwQ.github.io/edit/main/data/friends.tsx'
 const SITE_INFO = `title: 'Aris_QwQ'
 bio: '事在人為'
 website: 'https://blog.tendou-aris.com'
